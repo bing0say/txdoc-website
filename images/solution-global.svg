@@ -1,0 +1,99 @@
+<svg width="500" height="300" viewBox="0 0 500 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="globalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="dotGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#68d391;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#38b2ac;stop-opacity:1" />
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="500" height="300" fill="#1a202c" rx="12"/>
+
+  <!-- 世界地图轮廓（更准确的版本） -->
+
+  <!-- 北美洲 -->
+  <path d="M60 60 Q80 45 110 50 Q140 55 155 75 Q150 95 140 115 Q130 130 115 135 Q95 140 75 135 Q55 130 50 110 Q45 90 50 75 Q55 65 60 60 Z"
+        fill="url(#globalGradient)" opacity="0.8"/>
+
+  <!-- 格陵兰 -->
+  <path d="M135 35 Q145 30 155 35 Q160 45 155 55 Q145 60 135 55 Q130 45 135 35 Z"
+        fill="url(#globalGradient)" opacity="0.8"/>
+
+  <!-- 南美洲 -->
+  <path d="M100 150 Q110 145 125 150 Q135 160 140 180 Q145 200 140 220 Q135 240 125 250 Q115 255 105 250 Q95 240 90 220 Q85 200 90 180 Q95 160 100 150 Z"
+        fill="url(#globalGradient)" opacity="0.8"/>
+
+  <!-- 欧洲 -->
+  <path d="M200 55 Q220 50 240 55 Q250 65 245 80 Q240 95 225 100 Q210 105 195 100 Q185 95 180 80 Q175 65 185 55 Q192 50 200 55 Z"
+        fill="url(#globalGradient)" opacity="0.8"/>
+
+  <!-- 非洲 -->
+  <path d="M195 110 Q215 105 235 110 Q250 125 255 150 Q260 175 255 200 Q250 225 235 240 Q215 245 195 240 Q180 225 175 200 Q170 175 175 150 Q180 125 195 110 Z"
+        fill="url(#globalGradient)" opacity="0.8"/>
+
+  <!-- 亚洲 -->
+  <path d="M270 45 Q310 40 350 50 Q390 60 410 85 Q420 110 410 135 Q400 160 370 170 Q340 175 310 170 Q280 165 260 140 Q250 115 260 90 Q265 65 270 45 Z"
+        fill="url(#globalGradient)" opacity="0.8"/>
+
+  <!-- 印度次大陆 -->
+  <path d="M290 130 Q305 125 320 130 Q330 140 325 155 Q320 170 305 175 Q290 180 280 175 Q270 170 275 155 Q280 140 290 130 Z"
+        fill="url(#globalGradient)" opacity="0.8"/>
+
+  <!-- 澳大利亚 -->
+  <path d="M320 190 Q350 185 380 190 Q395 200 390 215 Q385 230 360 235 Q335 240 320 235 Q305 230 310 215 Q315 200 320 190 Z"
+        fill="url(#globalGradient)" opacity="0.8"/>
+
+  <!-- 日本 -->
+  <path d="M370 80 Q375 75 385 80 Q390 90 385 100 Q375 105 370 100 Q365 90 370 80 Z"
+        fill="url(#globalGradient)" opacity="0.8"/>
+
+  <!-- 英国 -->
+  <path d="M185 65 Q190 60 195 65 Q200 75 195 85 Q190 90 185 85 Q180 75 185 65 Z"
+        fill="url(#globalGradient)" opacity="0.8"/>
+
+  <!-- 服务节点和连接线 -->
+  <!-- 主要服务节点 -->
+  <circle cx="100" cy="90" r="6" fill="url(#dotGradient)" filter="url(#glow)"/>  <!-- 北美 -->
+  <circle cx="210" cy="75" r="6" fill="url(#dotGradient)" filter="url(#glow)"/>  <!-- 欧洲 -->
+  <circle cx="330" cy="100" r="6" fill="url(#dotGradient)" filter="url(#glow)"/> <!-- 亚洲 -->
+  <circle cx="350" cy="210" r="6" fill="url(#dotGradient)" filter="url(#glow)"/> <!-- 澳洲 -->
+  <circle cx="115" cy="200" r="6" fill="url(#dotGradient)" filter="url(#glow)"/> <!-- 南美 -->
+  <circle cx="215" cy="170" r="6" fill="url(#dotGradient)" filter="url(#glow)"/> <!-- 非洲 -->
+
+  <!-- 连接线 -->
+  <line x1="100" y1="90" x2="210" y2="75" stroke="#68d391" stroke-width="2" opacity="0.6" stroke-dasharray="4,4"/>
+  <line x1="210" y1="75" x2="330" y2="100" stroke="#68d391" stroke-width="2" opacity="0.6" stroke-dasharray="4,4"/>
+  <line x1="330" y1="100" x2="350" y2="210" stroke="#68d391" stroke-width="2" opacity="0.6" stroke-dasharray="4,4"/>
+  <line x1="100" y1="90" x2="115" y2="200" stroke="#68d391" stroke-width="2" opacity="0.6" stroke-dasharray="4,4"/>
+  <line x1="210" y1="75" x2="215" y2="170" stroke="#68d391" stroke-width="2" opacity="0.6" stroke-dasharray="4,4"/>
+  <line x1="330" y1="100" x2="215" y2="170" stroke="#68d391" stroke-width="2" opacity="0.6" stroke-dasharray="4,4"/>
+
+  <!-- 标题和说明 -->
+  <text x="250" y="35" text-anchor="middle" fill="white" font-size="20" font-weight="bold">全球服务覆盖</text>
+  <text x="250" y="55" text-anchor="middle" fill="#a0aec0" font-size="14">支持全球主要电商市场的订单管理</text>
+
+  <!-- 底部统计信息 -->
+  <rect x="50" y="250" width="400" height="35" fill="rgba(255,255,255,0.1)" rx="6"/>
+  <text x="70" y="270" fill="white" font-size="14" font-weight="bold">覆盖地区: 6大洲</text>
+  <text x="200" y="270" fill="white" font-size="14" font-weight="bold">服务国家: 50+</text>
+  <text x="330" y="270" fill="white" font-size="14" font-weight="bold">在线用户: 24/7</text>
+
+  <!-- 地区标签 -->
+  <text x="100" y="110" text-anchor="middle" fill="white" font-size="10" opacity="0.8">北美</text>
+  <text x="210" y="95" text-anchor="middle" fill="white" font-size="10" opacity="0.8">欧洲</text>
+  <text x="330" y="120" text-anchor="middle" fill="white" font-size="10" opacity="0.8">亚洲</text>
+  <text x="350" y="230" text-anchor="middle" fill="white" font-size="10" opacity="0.8">大洋洲</text>
+  <text x="115" y="220" text-anchor="middle" fill="white" font-size="10" opacity="0.8">南美</text>
+  <text x="215" y="190" text-anchor="middle" fill="white" font-size="10" opacity="0.8">非洲</text>
+</svg>

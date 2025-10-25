@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Generate Images</title>
+</head>
+<body>
+    <h2>图标生成工具</h2>
+    <p>使用以下Canvas生成的图片可以右键保存：</p>
+
+    <!-- Logo生成 -->
+    <h3>Logo (PNG 120x120)</h3>
+    <canvas id="logoCanvas" width="120" height="120" style="border: 1px solid #ccc;"></canvas>
+
+    <!-- Hero Dashboard预览图 -->
+    <h3>Dashboard Preview (500x300)</h3>
+    <canvas id="dashboardCanvas" width="500" height="300" style="border: 1px solid #ccc;"></canvas>
+
+    <!-- 全球解决方案图 -->
+    <h3>Global Solution (400x250)</h3>
+    <canvas id="globalCanvas" width="400" height="250" style="border: 1px solid #ccc;"></canvas>
+
+    <script>
+        // 生成Logo
+        const logoCanvas = document.getElementById('logoCanvas');
+        const logoCtx = logoCanvas.getContext('2d');
+
+        // 创建渐变
+        const logoGradient = logoCtx.createLinearGradient(0, 0, 120, 120);
+        logoGradient.addColorStop(0, '#667eea');
+        logoGradient.addColorStop(1, '#764ba2');
+
+        // 绘制圆形背景
+        logoCtx.fillStyle = logoGradient;
+        logoCtx.beginPath();
+        logoCtx.arc(60, 60, 56, 0, 2 * Math.PI);
+        logoCtx.fill();
+
+        // 绘制白色勾选标记
+        logoCtx.strokeStyle = 'white';
+        logoCtx.lineWidth = 6;
+        logoCtx.lineCap = 'round';
+        logoCtx.beginPath();
+        logoCtx.moveTo(30, 45);
+        logoCtx.lineTo(50, 65);
+        logoCtx.lineTo(90, 25);
+        logoCtx.stroke();
+
+        // 绘制文档图标
+        logoCtx.fillStyle = 'rgba(255,255,255,0.9)';
+        logoCtx.fillRect(40, 70, 40, 30);
+
+        // 文档线条
+        logoCtx.fillStyle = '#667eea';
+        logoCtx.fillRect(44, 74, 32, 2);
+        logoCtx.fillRect(44, 78, 24, 2);
+        logoCtx.fillRect(44, 82, 28, 2);
+
+        // 生成Dashboard预览
+        const dashboardCanvas = document.getElementById('dashboardCanvas');
+        const dashCtx = dashboardCanvas.getContext('2d');
+
+        // 背景渐变
+        const dashGradient = dashCtx.createLinearGradient(0, 0, 500, 300);
+        dashGradient.addColorStop(0, '#f8f9fa');
+        dashGradient.addColorStop(1, '#e9ecef');
+        dashCtx.fillStyle = dashGradient;
+        dashCtx.fillRect(0, 0, 500, 300);
+
+        // 模拟仪表板元素
+        dashCtx.fillStyle = 'white';
+        dashCtx.fillRect(20, 20, 460, 40);
+        dashCtx.fillRect(20, 80, 220, 180);
+        dashCtx.fillRect(260, 80, 220, 80);
+        dashCtx.fillRect(260, 180, 220, 80);
+
+        // 添加一些颜色块
+        dashCtx.fillStyle = '#667eea';
+        dashCtx.fillRect(30, 30, 60, 20);
+        dashCtx.fillStyle = '#28a745';
+        dashCtx.fillRect(100, 30, 60, 20);
+        dashCtx.fillStyle = '#ffc107';
+        dashCtx.fillRect(170, 30, 60, 20);
+
+        // 绘制图表样式的线条
+        dashCtx.strokeStyle = '#667eea';
+        dashCtx.lineWidth = 3;
+        dashCtx.beginPath();
+        dashCtx.moveTo(40, 200);
+        dashCtx.lineTo(80, 180);
+        dashCtx.lineTo(120, 160);
+        dashCtx.lineTo(160, 140);
+        dashCtx.lineTo(200, 120);
+        dashCtx.stroke();
+
+        // 生成全球解决方案图
+        const globalCanvas = document.getElementById('globalCanvas');
+        const globalCtx = globalCanvas.getContext('2d');
+
+        // 蓝色背景
+        globalCtx.fillStyle = '#e3f2fd';
+        globalCtx.fillRect(0, 0, 400, 250);
+
+        // 绘制世界地图风格的形状
+        globalCtx.fillStyle = '#667eea';
+
+        // 模拟大陆形状
+        globalCtx.beginPath();
+        globalCtx.ellipse(100, 100, 40, 25, 0, 0, 2 * Math.PI);
+        globalCtx.fill();
+
+        globalCtx.beginPath();
+        globalCtx.ellipse(200, 80, 35, 20, 0, 0, 2 * Math.PI);
+        globalCtx.fill();
+
+        globalCtx.beginPath();
+        globalCtx.ellipse(300, 120, 45, 30, 0, 0, 2 * Math.PI);
+        globalCtx.fill();
+
+        globalCtx.beginPath();
+        globalCtx.ellipse(150, 180, 50, 25, 0, 0, 2 * Math.PI);
+        globalCtx.fill();
+
+        // 添加连接线
+        globalCtx.strokeStyle = '#ff6b6b';
+        globalCtx.lineWidth = 2;
+        globalCtx.setLineDash([5, 5]);
+
+        globalCtx.beginPath();
+        globalCtx.moveTo(140, 100);
+        globalCtx.lineTo(165, 80);
+        globalCtx.stroke();
+
+        globalCtx.beginPath();
+        globalCtx.moveTo(235, 80);
+        globalCtx.lineTo(255, 120);
+        globalCtx.stroke();
+
+        globalCtx.beginPath();
+        globalCtx.moveTo(200, 180);
+        globalCtx.lineTo(270, 150);
+        globalCtx.stroke();
+
+        // 添加说明文字
+        globalCtx.font = '16px Arial';
+        globalCtx.fillStyle = '#333';
+        globalCtx.textAlign = 'center';
+        globalCtx.fillText('全球服务网络', 200, 30);
+        globalCtx.font = '12px Arial';
+        globalCtx.fillText('覆盖全球主要电商市场', 200, 50);
+    </script>
+
+    <div style="margin-top: 20px;">
+        <p><strong>使用说明：</strong></p>
+        <ol>
+            <li>右键点击每个Canvas图像</li>
+            <li>选择"图片另存为"</li>
+            <li>分别保存为：logo.png, hero-dashboard.png, solution-global.png</li>
+            <li>将文件放在images/目录下</li>
+        </ol>
+    </div>
+</body>
+</html>
